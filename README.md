@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo/sword3.png" alt="EFCHSword" height="150">
+  <img src="logo/sword3.0.png" alt="EFCHSword" height="150">
 </p>
 
 <h1 align="center">EFCHSword</h1>
@@ -38,7 +38,7 @@ EFCHSword 是一款强大的 Windows 平台驱动级计算机管理工具，提�
 <table>
   <tr>
     <td align="center" width="50%" valign="top">
-      <img src="logo/sword3.png" alt="EFCHSword" width="300"><br><br>
+      <img src="logo/sword3.0.png" alt="EFCHSword" width="300"><br><br>
       <strong>EFCHSword</strong><br>
       基于易语言（E）编写<br>
       极致自我保护 · 最强暴力操作

@@ -33,6 +33,10 @@ EFCHSword 是一款强大的 Windows 平台驱动级计算机管理工具，提�
 - **驱动模式（R0）**：加载 `EFCHKernelDriver`，进行内核级操作
 - **无驱动模式（R3）**：不加载驱动，纯用户态运行
 
+## 特别感谢
+
+感谢 [![KswordDEV/Ksword](https://img.shields.io/badge/-KswordDEV%2FKsword-2ea44f?style=for-the-badge&logo=github)](https://github.com/KswordDEV/Ksword) 提供UIACCESS、HVM等方面相关技术支持
+
 ## 两个版本
 
 <table>

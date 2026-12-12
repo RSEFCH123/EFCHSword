@@ -35,7 +35,7 @@ EFCHSword 是一款强大的 Windows 平台驱动级计算机管理工具，提�
 
 ## 特别感谢
 
-感谢 [![KswordDEV/Ksword](https://img.shields.io/badge/KswordDEV/Ksword-%23333?style=flat-square&logo=github&logoColor=white)](https://github.com/KswordDEV/Ksword) 提供技术支持
+感谢 [![KswordDEV/Ksword](https://img.shields.io/badge/KswordDEV/Ksword-%23333?style=flat-square&logo=github&logoColor=white)](https://github.com/KswordDEV/Ksword) 提供UIACCESS、HVM等相关方面的技术支持
 
 ## 两个版本
 
